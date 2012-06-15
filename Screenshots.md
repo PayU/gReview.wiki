@@ -1,5 +1,6 @@
 ## Configuration Screen
-![gReview](https://lh5.googleusercontent.com/-IYXYUZ-uZNQ/T9J9PobA4NI/AAAAAAAAANQ/hgFJ1lxztGA/s1108/gerritConfig1.JPG)
+
+![Configuration](https://lh4.googleusercontent.com/-0gT9nW8ZO0Q/T9u7gtvnCdI/AAAAAAAAAOQ/neJF4I-XzhQ/s1147/configuration.jpg)
 
 ## Verification Selection
 
