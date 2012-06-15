@@ -1,1 +1,1 @@
-Welcome to the gReview wiki!
+Welcome to the gReview wiki! gReview is a Bambo-Gerrit integration tool which allows Bamboo to verify changes submitted to Gerrit. Check out a few of our [screenshots](https://github.com/onepremise/gReview/wiki/Screenshots).
